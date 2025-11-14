@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EduVerse X — The Healthy Study Companion</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>EduVerse X</h1>
+        <p class="tagline">Study smart, stay healthy ✨</p>
+      </header>
+
+      <main>
+        <aside id="sidebar">
+          <div class="profile">
+            <div class="avatar">EX</div>
+            <div>
+              <span id="username" contenteditable="true">Hero</span>
+              <p>Level <span id="level">1</span> • XP <span id="xp">0</span></p>
+            </div>
+          </div>
+
+          <div class="bars">
+            <label>XP Progress</label>
+            <div class="bar"><div id="xpFill"></div></div>
+          </div>
+
+          <div class="bars">
+            <label>Energy</label>
+            <div class="bar"><div id="energyFill"></div></div>
+          </div>
+
+          <div id="missions">
+            <h3>Offline Missions</h3>
+            <ul></ul>
+            <button id="addMission">Add Mission</button>
+          </div>
+        </aside>
+
+        <section id="mainContent">
+          <div id="pomodoro">
+            <h2>Pomodoro Timer</h2>
+            <div id="timer">25:00</div>
+            <div class="controls">
+              <button id="startBtn">Start</button>
+              <button id="pauseBtn">Pause</button>
+              <button id="resetBtn">Reset</button>
+            </div>
+          </div>
+
+          <div id="flashcards">
+            <h2>Quick Flashcards</h2>
+            <textarea id="notesInput" placeholder="Enter notes..."></textarea>
+            <button id="makeFlashcards">Create</button>
+            <div id="flashArea"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>© 2025 EduVerse X. Built with HTML, CSS & JS.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
